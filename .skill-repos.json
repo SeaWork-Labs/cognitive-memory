@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "Intelligent multi-store memory system with human-like encoding, consolidation, decay, and recall. Use when setting up agent memory, configuring remember/forget triggers, enabling sleep-time reflection, building knowledge graphs, or adding audit trails. Replaces basic flat-file memory with a cognitive architecture featuring episodic, semantic, proce"
+}
